@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328955419857",
+    "project_id": "signin-example-9b58f",
+    "storage_bucket": "signin-example-9b58f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328955419857:android:b8a5b174c5d00ef59c79f0",
+        "android_client_info": {
+          "package_name": "com.dermascopeapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW-4GgvM9pXdYkSsDdv3JDDolrYUe5SOQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
